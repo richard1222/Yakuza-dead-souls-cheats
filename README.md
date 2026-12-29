@@ -543,3 +543,5 @@ A per-code attribution table lives in
 
 Cheats and documentation here are shared for personal use with a legitimately
 owned copy of the game. Reuse with credit is fine.
+
+Contributors: Saber (Muse) — contributor
